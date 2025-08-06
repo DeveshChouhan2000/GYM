@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Gym</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: #111;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 999;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ccc;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1571019613914-85f342c1d1c5?grayscale');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 1rem 0;
+      font-size: 1.2rem;
+    }
+
+    .cta {
+      background: #fff;
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .cta:hover {
+      background: #ddd;
+    }
+
+    section {
+      padding: 3rem 2rem;
+    }
+
+    .services, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #111;
+      padding: 1.5rem;
+      border: 1px solid #333;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #fff;
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    th {
+      background-color: #111;
+    }
+
+    .footer {
+      background: #111;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .footer a {
+      margin: 0 1rem;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    input, textarea, select {
+      padding: 0.8rem;
+      border: 1px solid #444;
+      background: #000;
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2>Elevate Gym</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#members">Members</a>
+      <a href="#workout">Workout Plan</a>
+      <a href="#diet">Diet Plan</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Push Beyond Limits</h1>
+    <p>Your body can stand almost anything. It’s your mind that you have to convince.</p>
+    <button class="cta">Join Now</button>
+  </section>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">Training Programs</div>
+      <div class="card">Body Transformation</div>
+      <div class="card">Personal Diet Plans</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="card">"Best transformation program ever!" – Alex</div>
+      <div class="card">"Highly motivating trainers." – Priya</div>
+      <div class="card">"Top-notch meal plans." – Rahul</div>
+    </div>
+  </section>
+
+  <!-- (Previous content remains unchanged above) -->
+  <section id="members">
+    <h2>Member List</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Full Name</th>
+          <th>Membership ID</th>
+          <th>Plan Type</th>
+          <th>Join Date</th>
+          <th>Assigned Trainer</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Devesh Chouhan</td>
+          <td>GYM001</td>
+          <td>Premium (₹1,999/month)</td>
+          <td>2025-01-01</td>
+          <td>Rohit Singh</td>
+          <td>Active</td>
+          <td><button class="cta">Edit</button></td>
+        </tr>
+        <!-- Add more rows -->
+      </tbody>
+    </table>
+  </section>
+
+  <section id="plans">
+    <h2>Gym Membership Plans</h2>
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613571-0c74c0c5f3c3?auto=format&fit=crop&w=800&q=80" alt="Basic Plan" style="width:100%; border-radius: 8px; margin-bottom: 1rem;">
+        <h3>Basic</h3>
+        <p>Access to gym equipment only.<br><strong>₹999/month</strong></p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1583454110550-7d8d9bda563d?auto=format&fit=crop&w=800&q=80" alt="Premium Plan" style="width:100%; border-radius: 8px; margin-bottom: 1rem;">
+        <h3>Premium</h3>
+        <p>Includes equipment + group classes.<br><strong>₹1,999/month</strong></p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594737625785-c0b8fbe6fd48?auto=format&fit=crop&w=800&q=80" alt="Elite Plan" style="width:100%; border-radius: 8px; margin-bottom: 1rem;">
+        <h3>Elite</h3>
+        <p>All Premium benefits + personal trainer.<br><strong>₹2,999/month</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="workout">
+    <h2>Workout Plans</h2>
+    <div class="card">
+      <h3>Weight Loss</h3>
+      <p>Jump Rope: 3 sets x 2 mins<br>Squats: 4 sets x 15 reps<br>Schedule: Mon-Wed-Fri</p>
+    </div>
+    <div class="card">
+      <h3>Muscle Gain</h3>
+      <p>Deadlift: 4x6<br>Bench Press: 4x8<br>Schedule: Mon-Tue-Thu-Fri</p>
+    </div>
+    <div class="card">
+      <h3>Strength Training</h3>
+      <p>Power Clean: 3x5<br>Push Press: 4x4<br>Schedule: Tue-Thu-Sat</p>
+    </div>
+    <div class="card">
+      <h3>Beginner to Advanced</h3>
+      <p>Progressive overload routine with flexibility</p>
+    </div>
+  </section>
+
+  <section id="diet">
+    <h2>Diet Plans</h2>
+    <div class="card">
+      <h3>Weight Loss - Vegetarian</h3>
+      <p>Breakfast: Oats & Fruit<br>Lunch: Salad + Tofu<br>Dinner: Soup & Veggies<br>Snacks: Nuts<br>Macros: 40C/30P/30F</p>
+    </div>
+    <div class="card">
+      <h3>Muscle Gain - Non-Veg</h3>
+      <p>Breakfast: Eggs & Toast<br>Lunch: Chicken + Rice<br>Dinner: Fish + Veggies<br>Snacks: Greek Yogurt<br>Macros: 50C/30P/20F</p>
+    </div>
+    <div class="card">
+      <h3>Maintenance - Veg</h3>
+      <p>Balanced meals with dal, roti, vegetables and fruits.<br>Macros: 45C/25P/30F</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <select>
+        <option>Membership Inquiry</option>
+        <option>Trainer Contact</option>
+      </select>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button class="cta" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Elevate Gym</p>
+    <div>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+    </div>
+  </footer>
+</body>
+
+</html>
